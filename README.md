@@ -2,7 +2,9 @@
 
 This standalone package converts multi-echo MRI cases, trains an adaptive 3D U-Net for mask prediction, fine-tunes it on new cases, and runs inference on one case at a time. Run the commands below from this package directory.
 
-Initially created for segmentation ("everything but lungs") of 6 echo abdominal IDEAL-IQ data with limited variability in echo timing for the purpose of quantitative susceptibility mapping. If used for different applications with greater TE variability, testing is required and further modifications of network architecture can be necessary.
+The network converts 6 input GRE echo magnitude images into a single mask.
+
+Initially created for segmentation ("all tissue but lungs") of 6 echo abdominal IDEAL-IQ data with limited variability in echo timing for the purpose of quantitative susceptibility mapping. If used for different applications with greater TE variability, testing is required and further modifications of network architecture can be necessary.
 
 This model IS NOT intended to generate multiple organ segmentation.
 
