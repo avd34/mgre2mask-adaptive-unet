@@ -1,4 +1,4 @@
-# mgre2mask adaptive 3D vox
+# mgre2mask adaptive 3D
 
 This standalone package converts multi-echo MRI cases, trains an adaptive 3D U-Net for mask prediction, fine-tunes it on new cases, and runs inference on one case at a time. Run the commands below from this package directory.
 
